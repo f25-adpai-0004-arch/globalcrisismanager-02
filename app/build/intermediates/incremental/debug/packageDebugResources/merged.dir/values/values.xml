@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#4CAF50</color>
+    <color name="accent_red">#F44336</color>
+    <color name="dark_bg">#121212</color>
+    <color name="divider">#2A2A2A</color>
+    <color name="event_bg">#0D0D0D</color>
+    <color name="policy_bg">#1A1A1A</color>
+    <color name="status_bg">#1E1E1E</color>
+    <color name="text_dim">#808080</color>
+    <color name="text_light">#E0E0E0</color>
+    <string name="app_name">Global Crisis Manager</string>
+    <string name="climate_collapse">Runaway climate change!</string>
+    <string name="co2">CO₂: %.1f ppm</string>
+    <string name="event_log">Event Log</string>
+    <string name="funds">Funds: $%.0fM</string>
+    <string name="game_over">GAME OVER</string>
+    <string name="insufficient_funds">Insufficient funds!</string>
+    <string name="next_year">Next Year</string>
+    <string name="policies">Policies</string>
+    <string name="policy_applied">Applied: %s to %s</string>
+    <string name="policy_label">%1$s ($%2$dM)</string>
+    <string name="select_region">Select a region first</string>
+    <string name="year">Year: %d</string>
+    <style name="Theme.App" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorPrimaryDark">#2E7D32</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/dark_bg</item>
+        <item name="android:textColorPrimary">@color/text_light</item>
+        <item name="android:textColorSecondary">@color/text_dim</item>
+    </style>
+</resources>
